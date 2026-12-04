@@ -1467,3 +1467,1076 @@ a:hover {
     width: 240px;
     height: 280px;
 }
+
+
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+   AMAZON CLONE
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* MAIN NAVBAR */
+
+    .heading {
+        width: 100%;
+        height: auto;
+    }
+
+    .ho {
+        width: 100%;
+        height: auto;
+        min-height: 65px;
+        padding: 5px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .aml {
+        width: 105px;
+        height: 45px;
+        order: 1;
+    }
+
+    #as {
+        width: 100px;
+        height: 42px;
+    }
+
+    .locn {
+        order: 2;
+        width: auto;
+        height: 45px;
+        gap: 2px;
+    }
+
+    #map {
+        height: 25px;
+    }
+
+    #lp1 {
+        font-size: 10px;
+    }
+
+    #lp2 {
+        font-size: 12px;
+    }
+
+    .lang {
+        order: 3;
+        width: 45px;
+        height: 40px;
+    }
+
+    #stl {
+        font-size: 13px;
+    }
+
+    .sing {
+        order: 4;
+        width: 75px;
+        height: 40px;
+    }
+
+    #p1 {
+        font-size: 10px;
+    }
+
+    #p2 {
+        font-size: 12px;
+    }
+
+    .popup {
+        display: none !important;
+    }
+
+    .retn {
+        order: 5;
+        width: 65px;
+        height: 40px;
+    }
+
+    #ord1 {
+        font-size: 11px;
+    }
+
+    #ord2 {
+        font-size: 12px;
+    }
+
+    .cart {
+        order: 6;
+        width: 55px;
+        height: 40px;
+    }
+
+    #carti {
+        height: 22px;
+    }
+
+    #cartp {
+        font-size: 13px;
+    }
+
+    /* SEARCH BAR */
+
+    .search {
+        order: 7;
+        width: 100%;
+        height: 43px;
+        margin: 3px 0;
+    }
+
+    .search form {
+        width: 100%;
+        height: 40px;
+    }
+
+    #s1 {
+        width: 48px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    #s2 {
+        width: 100%;
+        min-width: 0;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    #s2::placeholder {
+        font-size: 13px;
+    }
+
+    #btn {
+        height: 40px;
+    }
+
+    #s3 {
+        height: 40px;
+    }
+
+
+    /* SECOND NAVBAR */
+
+    .hed2 {
+        width: 100%;
+    }
+
+    .ho2 {
+        width: 100%;
+        height: 42px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        justify-content: flex-start;
+        gap: 12px;
+        padding: 0 8px;
+        white-space: nowrap;
+    }
+
+    .ho2 > div {
+        flex-shrink: 0;
+    }
+
+    .ho2 b {
+        font-size: 12px;
+    }
+
+    .d1 {
+        width: 45px;
+    }
+
+    #all {
+        width: 35px;
+        height: 28px;
+    }
+
+    .pop {
+        z-index: 1000;
+        left: 0;
+    }
+
+    .cont {
+        width: 300px;
+        height: 75vh;
+    }
+
+    #navh {
+        width: 100%;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .Main {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+        border: none;
+    }
+
+    .Maind {
+        width: 100%;
+    }
+
+    /* BANNER */
+
+    .mid {
+        width: 100%;
+        height: auto;
+    }
+
+    #miid {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* MAIN IMAGE CARDS */
+
+    .sec1 {
+        width: 100%;
+        margin: 0;
+        padding: 8px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 10px;
+    }
+
+    .md1,
+    .sd {
+        grid-row: auto;
+        grid-column: auto;
+        width: 100%;
+        height: auto;
+    }
+
+    #is1 {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    #is2 {
+        grid-column: auto;
+        grid-column-start: auto;
+        grid-column-end: auto;
+        width: 100%;
+    }
+
+    .isc2 {
+        min-height: 120px;
+        padding: 5px;
+        justify-content: center;
+    }
+
+    #pg1 {
+        margin: 5px;
+        font-size: 15px;
+    }
+
+    #btng {
+        width: 90%;
+        height: 32px;
+        margin: 5px auto;
+        font-size: 12px;
+    }
+
+    .isc22 {
+        width: 100%;
+    }
+
+    .isd {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* PRODUCT SECTIONS */
+
+    .sec2 {
+        width: 96%;
+        height: auto;
+        min-height: 250px;
+        margin: 12px auto;
+        padding: 10px 5px;
+        overflow: hidden;
+    }
+
+    .sec2 b {
+        display: inline-block;
+        margin: 5px;
+        font-size: 17px;
+    }
+
+    #asec2 {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    /* HORIZONTAL PRODUCT SCROLL */
+
+    .cloths {
+        width: 100%;
+        height: 210px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        display: grid;
+        grid-template-columns: repeat(19, 135px);
+        gap: 8px;
+        align-items: center;
+    }
+
+    .cloths1 {
+        width: 130px;
+        height: 180px;
+        object-fit: contain;
+    }
+
+    .cloths1:hover {
+        transform: none;
+    }
+
+
+    /* PROMOTIONAL IMAGE SECTIONS */
+
+    .sec3 {
+        width: 96%;
+        height: auto;
+        margin: 12px auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .divt {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    #isec3 {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+
+    /* TITAN BANNER */
+
+    .sec4 {
+        width: 100%;
+        height: auto;
+        margin: 15px auto;
+        padding: 5px;
+    }
+
+    #sec4i {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+
+    /* SIGN IN SECTION */
+
+    .sec5d {
+        width: 100%;
+        height: 140px;
+        padding: 10px;
+    }
+
+    .sec5d b {
+        font-size: 17px;
+        text-align: center;
+    }
+
+    #sec5b {
+        width: 80%;
+        max-width: 255px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .sec5d p {
+        font-size: 12px;
+    }
+
+
+    /* FOOTER */
+
+    .foot {
+        width: 100%;
+    }
+
+    .fsec1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .back {
+        width: 100%;
+        height: 45px;
+        font-size: 15px;
+    }
+
+    .fg {
+        width: 100%;
+        height: auto;
+        padding: 20px 12px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 15px;
+        row-gap: 25px;
+        position: static;
+    }
+
+    .fd {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .fg b {
+        font-size: 14px;
+    }
+
+    .fg a {
+        font-size: 12px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* FOOTER LOGO AND LANGUAGE */
+
+    .lf {
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .lf #as {
+        width: 100px;
+        height: 40px;
+    }
+
+    .fid {
+        width: 70px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+
+    /* LOWER FOOTER */
+
+    .fsec2 {
+        width: 100%;
+        height: auto;
+    }
+
+    .l2sec {
+        width: 100%;
+        height: auto;
+        padding: 20px 12px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 20px 12px;
+    }
+
+    .ditem {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .ditem b {
+        font-size: 12px;
+    }
+
+    .ditem a {
+        font-size: 11px;
+    }
+
+    .cfw {
+        width: 100%;
+        height: auto;
+        padding: 15px 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .cfw a {
+        font-size: 11px;
+    }
+
+    .cdl {
+        width: 100%;
+        height: auto;
+        padding: 12px 5px;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    .cdl p {
+        margin: 5px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE PHONES
+===================================== */
+
+@media screen and (max-width: 380px) {
+
+    .aml {
+        width: 85px;
+    }
+
+    #as {
+        width: 82px;
+    }
+
+    .locn {
+        width: 115px;
+    }
+
+    #lp1 {
+        font-size: 9px;
+    }
+
+    #lp2 {
+        font-size: 11px;
+    }
+
+    .sec1 {
+        gap: 6px;
+        padding: 5px;
+    }
+
+    .sec2 b {
+        font-size: 15px;
+    }
+
+    .cloths {
+        grid-template-columns: repeat(19, 115px);
+        height: 185px;
+    }
+
+    .cloths1 {
+        width: 110px;
+        height: 160px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE - AMAZON CLONE
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* MAIN NAVBAR */
+
+    .heading {
+        height: auto;
+        width: 100%;
+    }
+
+    .ho {
+        height: auto;
+        min-height: 60px;
+        padding: 7px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .aml {
+        width: 105px;
+        height: 43px;
+    }
+
+    #as {
+        width: 100px;
+        height: 42px;
+        object-fit: contain;
+    }
+
+    .locn {
+        display: none;
+    }
+
+    .search {
+        order: 5;
+        width: 100%;
+        height: 43px;
+    }
+
+    .search form {
+        width: 100%;
+        height: 40px;
+    }
+
+    #s1 {
+        width: 48px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    #s2 {
+        width: 100%;
+        min-width: 0;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    #btn {
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+    #s3 {
+        height: 39px;
+        width: 40px;
+    }
+
+    .lang {
+        width: auto;
+        height: 43px;
+    }
+
+    .sing {
+        width: auto;
+        padding: 5px;
+        height: 43px;
+    }
+
+    #p1 {
+        font-size: 10px;
+    }
+
+    #p2 {
+        font-size: 13px;
+    }
+
+    .retn {
+        width: auto;
+        height: 43px;
+        padding: 4px;
+    }
+
+    #ord1 {
+        font-size: 10px;
+    }
+
+    #ord2 {
+        font-size: 12px;
+    }
+
+    .cart {
+        width: 55px;
+        height: 43px;
+    }
+
+    #carti {
+        height: 23px;
+    }
+
+    #cartp {
+        font-size: 12px;
+    }
+
+    /* SECOND NAVBAR */
+
+    .ho2 {
+        width: 100%;
+        height: 42px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        gap: 8px;
+        padding: 0 8px;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .ho2::-webkit-scrollbar {
+        display: none;
+    }
+
+    .ho2 > div {
+        flex: 0 0 auto;
+    }
+
+    .ho2 b {
+        font-size: 12px;
+    }
+
+    /* MAIN CONTENT */
+
+    .Main,
+    .Maind {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .mid {
+        width: 100%;
+        height: auto;
+    }
+
+    #miid {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* MAIN PRODUCT CARDS */
+
+    .sec1 {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 12px;
+    }
+
+    .md1,
+    .sd,
+    .isc2,
+    .isc22 {
+        min-width: 0;
+        width: 100%;
+        height: auto;
+        grid-row: auto;
+        grid-column: auto;
+        overflow: hidden;
+    }
+
+    #is1,
+    .isd {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #is2 {
+        width: 100%;
+        grid-column: auto;
+    }
+
+    #pg1 {
+        margin: 8px;
+        font-size: 17px;
+    }
+
+    #btng {
+        width: 90%;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    /* PRODUCT SECTION */
+
+    .sec2 {
+        width: 96%;
+        height: auto;
+        min-height: 0;
+        margin: 15px auto;
+        padding: 12px 0;
+        overflow: hidden;
+    }
+
+    .sec2 b {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 17px;
+    }
+
+    #asec2 {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    /* IMPORTANT: HORIZONTAL SWIPE */
+
+    .cloths,
+    .clothss {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0;
+
+        gap: 12px;
+        padding: 10px 12px;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        grid-template-columns: none !important;
+
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+        touch-action: pan-x pan-y;
+
+        scrollbar-width: none;
+    }
+
+    .cloths::-webkit-scrollbar,
+    .clothss::-webkit-scrollbar {
+        display: none;
+    }
+
+    .cloths1 {
+        flex: 0 0 155px !important;
+        width: 155px !important;
+        min-width: 155px;
+        max-width: 155px;
+
+        height: 205px !important;
+        object-fit: contain;
+
+        scroll-snap-align: start;
+    }
+
+    .cloths1:hover {
+        transform: none;
+    }
+
+    /* PROMOTIONAL BANNERS */
+
+    .sec3 {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+
+        width: 100%;
+        height: auto;
+        justify-content: flex-start;
+        align-items: center;
+
+        gap: 12px;
+        padding: 10px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .sec3::-webkit-scrollbar {
+        display: none;
+    }
+
+    .divt {
+        flex: 0 0 85%;
+        width: 85%;
+        overflow: hidden;
+        scroll-snap-align: start;
+    }
+
+    #isec3 {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    /* LAST BANNER */
+
+    .sec4 {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+
+    #sec4i {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* SIGN IN SECTION */
+
+    .sec5d {
+        height: 145px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .sec5d b {
+        font-size: 19px;
+    }
+
+    #sec5b {
+        width: 80%;
+        max-width: 255px;
+    }
+
+    /* FOOTER */
+
+    .fsec1 {
+        width: 100%;
+        height: auto;
+    }
+
+    .fg {
+        width: 100%;
+        height: auto;
+        padding: 25px 15px;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+
+        top: 0;
+    }
+
+    .fg b {
+        font-size: 14px;
+    }
+
+    .fg a {
+        font-size: 12px;
+    }
+
+    .fd {
+        min-width: 0;
+    }
+
+    .lf {
+        height: auto;
+        min-height: 75px;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .l2sec {
+        width: 100%;
+        height: auto;
+        padding: 20px 12px;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+
+    .ditem {
+        font-size: 11px;
+    }
+
+    .ditem b {
+        font-size: 12px;
+    }
+
+    .cfw {
+        height: auto;
+        padding: 12px 5px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: 11px;
+    }
+
+    .cdl {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    .fsec2 {
+        height: auto;
+        min-height: 0;
+    }
+
+    /* HIDE DESKTOP POPUPS ON MOBILE */
+
+    .popup,
+    .pop,
+    .imgd,
+    .imgd2 {
+        display: none !important;
+    }
+
+}
+
+
+/* SMALL PHONES */
+
+@media screen and (max-width: 380px) {
+
+    .cloths1 {
+        flex-basis: 135px !important;
+        width: 135px !important;
+        min-width: 135px;
+        max-width: 135px;
+        height: 185px !important;
+    }
+
+    .sec1 {
+        gap: 8px;
+        padding: 7px;
+    }
+
+    #p2 {
+        font-size: 11px;
+    }
+
+    .fg {
+        gap: 18px;
+    }
+
+}
